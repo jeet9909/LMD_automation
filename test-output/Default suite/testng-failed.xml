@@ -3,14 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="TC_TIC_Center_Body.TC_Central_Body_Designation">
+      <class name="TC_TIC_Center_Body.TC_Central_Body_Employee">
         <methods>
           <include name="Close"/>
           <include name="Invoke"/>
           <include name="pageobject"/>
-          <include name="LMD_845_Designation"/>
+          <include name="LMD_843_Employee_Master"/>
         </methods>
-      </class> <!-- TC_TIC_Center_Body.TC_Central_Body_Designation -->
+      </class> <!-- TC_TIC_Center_Body.TC_Central_Body_Employee -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
